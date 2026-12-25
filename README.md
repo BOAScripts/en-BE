@@ -214,6 +214,7 @@ MIT License - see [LICENSE](LICENSE) file for details
 - Locale definition based on POSIX standards
 - [Credits](docs/CREDITS.md)
 - [Locale data decisions and sources](docs/LOCALE-DATA.md)
+- [Upstream discussions and references](docs/REF.md)
 - Community contributions welcome
 
 ## Support
